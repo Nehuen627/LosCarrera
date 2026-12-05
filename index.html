@@ -4,11 +4,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hospedaje Los Carrera | Alojamiento en Osorno con Calefacción, Chile</title>
+  <title>Hospedaje Los Carrera | Alojamiento en Osorno, Chile</title>
   <meta name="description"
-    content="Hospedaje Los Carrera: tu alojamiento en Osorno, Chile. Habitaciones y apartamentos con calefacción central, desayuno express, Wi-Fi gratis y estacionamiento privado incluido." />
+    content="Hospedaje Los Carrera en Osorno, Chile. Habitaciones y apartamentos con calefacción central, desayuno express, Wi-Fi gratis y estacionamiento privado." />
   <meta name="keywords"
     content="alojamiento en Osorno, hospedaje en Osorno, alojamiento con calefacción en Osorno, Hospedaje Los Carrera, alojamiento Osorno, hospedaje Osorno, calefacción, habitaciones en Osorno, apartamentos familiares Osorno, Los Lagos Chile" />
+  <link rel="canonical" href="https://hospedajeloscarrera.cl/" />
+
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -49,21 +55,22 @@
 <body class="bg-background text-dark font-sans antialiased">
 
   <header class="sticky top-0 z-40 bg-background/95 backdrop-blur border-b border-surface/30 shadow-sm">
-    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between"
+    <nav class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between"
       aria-label="Navegación principal">
       <a href="#inicio" class="font-display text-xl sm:text-2xl font-bold text-primary flex items-center gap-2">
         <i class="fa-solid fa-house-chimney text-secondary"></i>
         Los Carrera
       </a>
 
-      <ul class="hidden md:flex items-center gap-7 font-medium text-sm lg:text-base">
-        <li><a href="#inicio" class="hover:text-primary transition-colors">Inicio</a></li>
-        <li><a href="#habitaciones" class="hover:text-primary transition-colors">Habitaciones</a></li>
-        <li><a href="#servicios" class="hover:text-primary transition-colors">Servicios</a></li>
-        <li><a href="#resenas" class="hover:text-primary transition-colors">Reseñas</a></li>
-        <li><a href="#ubicacion" class="hover:text-primary transition-colors">Ubicación</a></li>
+      <ul id="mobile-menu"
+        class="hidden md:flex md:items-center md:gap-7 font-medium text-sm lg:text-base absolute md:static top-16 left-0 right-0 bg-background md:bg-transparent border-t md:border-t-0 border-surface/30 px-4 py-3 md:p-0 space-y-1 md:space-y-0 shadow-md md:shadow-none">
+        <li><a href="#inicio" class="block py-3 px-2 md:py-0 md:px-0 rounded md:rounded-none hover:bg-surface/20 md:hover:bg-transparent hover:text-primary transition-colors">Inicio</a></li>
+        <li><a href="#habitaciones" class="block py-3 px-2 md:py-0 md:px-0 rounded md:rounded-none hover:bg-surface/20 md:hover:bg-transparent hover:text-primary transition-colors">Habitaciones</a></li>
+        <li><a href="#servicios" class="block py-3 px-2 md:py-0 md:px-0 rounded md:rounded-none hover:bg-surface/20 md:hover:bg-transparent hover:text-primary transition-colors">Servicios</a></li>
+        <li><a href="#resenas" class="block py-3 px-2 md:py-0 md:px-0 rounded md:rounded-none hover:bg-surface/20 md:hover:bg-transparent hover:text-primary transition-colors">Reseñas</a></li>
+        <li><a href="#ubicacion" class="block py-3 px-2 md:py-0 md:px-0 rounded md:rounded-none hover:bg-surface/20 md:hover:bg-transparent hover:text-primary transition-colors">Ubicación</a></li>
         <li><a href="#contacto"
-            class="bg-primary text-white px-5 py-2 rounded-full hover:bg-secondary hover:text-dark transition-colors">Contacto</a>
+            class="block md:inline-block py-3 px-2 md:px-5 md:py-2 rounded md:rounded-full bg-primary text-white text-center hover:bg-secondary hover:text-dark transition-colors">Contacto</a>
         </li>
       </ul>
 
@@ -73,17 +80,6 @@
         <i class="fa-solid fa-bars text-xl"></i>
       </button>
     </nav>
-
-    <div id="mobile-menu" class="hidden md:hidden border-t border-surface/30 bg-background">
-      <ul class="px-4 py-3 space-y-1 font-medium">
-        <li><a href="#inicio" class="block py-3 px-2 rounded hover:bg-surface/20">Inicio</a></li>
-        <li><a href="#habitaciones" class="block py-3 px-2 rounded hover:bg-surface/20">Habitaciones</a></li>
-        <li><a href="#servicios" class="block py-3 px-2 rounded hover:bg-surface/20">Servicios</a></li>
-        <li><a href="#resenas" class="block py-3 px-2 rounded hover:bg-surface/20">Reseñas</a></li>
-        <li><a href="#ubicacion" class="block py-3 px-2 rounded hover:bg-surface/20">Ubicación</a></li>
-        <li><a href="#contacto" class="block py-3 px-2 rounded bg-primary text-white text-center">Contacto</a></li>
-      </ul>
-    </div>
   </header>
 
   <main>
@@ -432,11 +428,11 @@
             <div class="mt-6 pt-6 border-t border-surface/20 w-full max-w-sm text-sm text-dark/80 space-y-1.5">
               <p>
                 <strong>Celular:</strong>
-                <a href="tel:+56966502509" class="hover:text-primary transition-colors">+56 9 6650 2509</a>
+                <a href="tel:+56966502509" class="hover:text-primary transition-colors">Llamar al +56 9 6650 2509</a>
               </p>
               <p>
                 <strong>Teléfono fijo:</strong>
-                <a href="tel:0642267740" class="hover:text-primary transition-colors">0642267740</a>
+                <a href="tel:0642267740" class="hover:text-primary transition-colors">Llamar al 0642267740</a>
               </p>
             </div>
           </div>
@@ -451,8 +447,7 @@
       <p class="text-sm text-background/75 mt-1">Alojamiento en Osorno con calefacción central · Hospedaje familiar en
         Los Lagos, Chile.</p>
       <p class="text-xs text-background/65 mt-2">
-        Celular: <a href="tel:+56966502509" class="hover:text-secondary transition-colors">+56 9 6650 2509</a> ·
-        Teléfono fijo: <a href="tel:0642267740" class="hover:text-secondary transition-colors">0642267740</a>
+        Celular: +56 9 6650 2509 · Teléfono fijo: 0642267740
       </p>
     </div>
     <div class="border-t border-background/15 py-5 text-center text-sm text-background/60">
@@ -464,7 +459,8 @@
   <a href="https://wa.me/56966502509?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20y%20tarifas%20en%20Hospedaje%20Los%20Carrera."
     target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp"
     class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1ebe5d] text-white shadow-xl flex items-center justify-center text-3xl transition-transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-[#25D366]/40">
-    <i class="fa-brands fa-whatsapp"></i>
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+    <span class="sr-only">Consultar por WhatsApp</span>
   </a>
 
   <!-- Modal interactivo de detalle de habitación / apartamento -->
@@ -478,7 +474,8 @@
         <div>
           <span id="unit-modal-badge"
             class="inline-block text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full bg-secondary/25 text-dark mb-1.5"></span>
-          <h3 id="unit-modal-title" class="font-display text-2xl sm:text-3xl font-bold text-dark leading-snug"></h3>
+          <p id="unit-modal-title" role="heading" aria-level="3"
+            class="font-display text-2xl sm:text-3xl font-bold text-dark leading-snug">Detalle de alojamiento</p>
         </div>
         <button id="unit-modal-close" type="button"
           class="w-10 h-10 shrink-0 rounded-full bg-surface/15 text-dark hover:bg-primary hover:text-white flex items-center justify-center transition-colors focus:outline-none focus:ring-2 focus:ring-primary"
