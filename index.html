@@ -64,11 +64,21 @@
 
       <ul id="mobile-menu"
         class="hidden md:flex md:items-center md:gap-7 font-medium text-sm lg:text-base absolute md:static top-16 left-0 right-0 bg-background md:bg-transparent border-t md:border-t-0 border-surface/30 px-4 py-3 md:p-0 space-y-1 md:space-y-0 shadow-md md:shadow-none">
-        <li><a href="#inicio" class="block py-3 px-2 md:py-0 md:px-0 rounded md:rounded-none hover:bg-surface/20 md:hover:bg-transparent hover:text-primary transition-colors">Inicio</a></li>
-        <li><a href="#habitaciones" class="block py-3 px-2 md:py-0 md:px-0 rounded md:rounded-none hover:bg-surface/20 md:hover:bg-transparent hover:text-primary transition-colors">Habitaciones</a></li>
-        <li><a href="#servicios" class="block py-3 px-2 md:py-0 md:px-0 rounded md:rounded-none hover:bg-surface/20 md:hover:bg-transparent hover:text-primary transition-colors">Servicios</a></li>
-        <li><a href="#resenas" class="block py-3 px-2 md:py-0 md:px-0 rounded md:rounded-none hover:bg-surface/20 md:hover:bg-transparent hover:text-primary transition-colors">Reseñas</a></li>
-        <li><a href="#ubicacion" class="block py-3 px-2 md:py-0 md:px-0 rounded md:rounded-none hover:bg-surface/20 md:hover:bg-transparent hover:text-primary transition-colors">Ubicación</a></li>
+        <li><a href="#inicio"
+            class="block py-3 px-2 md:py-0 md:px-0 rounded md:rounded-none hover:bg-surface/20 md:hover:bg-transparent hover:text-primary transition-colors">Inicio</a>
+        </li>
+        <li><a href="#habitaciones"
+            class="block py-3 px-2 md:py-0 md:px-0 rounded md:rounded-none hover:bg-surface/20 md:hover:bg-transparent hover:text-primary transition-colors">Habitaciones</a>
+        </li>
+        <li><a href="#servicios"
+            class="block py-3 px-2 md:py-0 md:px-0 rounded md:rounded-none hover:bg-surface/20 md:hover:bg-transparent hover:text-primary transition-colors">Servicios</a>
+        </li>
+        <li><a href="#resenas"
+            class="block py-3 px-2 md:py-0 md:px-0 rounded md:rounded-none hover:bg-surface/20 md:hover:bg-transparent hover:text-primary transition-colors">Reseñas</a>
+        </li>
+        <li><a href="#ubicacion"
+            class="block py-3 px-2 md:py-0 md:px-0 rounded md:rounded-none hover:bg-surface/20 md:hover:bg-transparent hover:text-primary transition-colors">Ubicación</a>
+        </li>
         <li><a href="#contacto"
             class="block md:inline-block py-3 px-2 md:px-5 md:py-2 rounded md:rounded-full bg-primary text-white text-center hover:bg-secondary hover:text-dark transition-colors">Contacto</a>
         </li>
@@ -121,7 +131,8 @@
     <section id="nosotros" class="bg-background py-20 sm:py-28">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
         <div>
-          <span class="text-primary font-semibold uppercase tracking-wider text-sm">Sobre nuestro hospedaje en Osorno</span>
+          <span class="text-primary font-semibold uppercase tracking-wider text-sm">Sobre nuestro hospedaje en
+            Osorno</span>
           <h2 class="font-display text-3xl sm:text-4xl font-bold text-dark mt-2">
             Un alojamiento en Osorno con calefacción y calidez de hogar
           </h2>
@@ -162,7 +173,8 @@
     <section id="habitaciones" class="bg-surface/25 py-20 sm:py-28">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center max-w-3xl mx-auto mb-14">
-          <span class="text-primary font-semibold uppercase tracking-wider text-sm">Alojamiento en Osorno a tu medida</span>
+          <span class="text-primary font-semibold uppercase tracking-wider text-sm">Alojamiento en Osorno a tu
+            medida</span>
           <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">
             Habitaciones y apartamentos con calefacción
           </h2>
@@ -186,6 +198,10 @@
           <span class="text-primary font-semibold uppercase tracking-wider text-sm">Comodidades del hospedaje</span>
           <h2 class="font-display text-3xl sm:text-4xl font-bold mt-2">Servicios incluidos en tu alojamiento</h2>
           <div class="w-16 h-1 bg-secondary rounded mx-auto mt-4"></div>
+          <p class="mt-4 inline-flex items-center gap-2 text-sm font-medium text-dark/80 bg-surface/20 px-4 py-1.5 rounded-full">
+            <i class="fa-solid fa-ban text-primary" aria-hidden="true"></i>
+            <span>No se admiten mascotas</span>
+          </p>
         </div>
 
         <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -392,7 +408,15 @@
                     class="fa-solid fa-clock"></i></span>
                 <div>
                   <p class="font-semibold">Horarios de estadía</p>
-                  <p class="text-dark/75">Check-in: 14:00 hrs · Check-out: 11:00 hrs</p>
+                  <p class="text-dark/75">Check-in: 14:00 hrs · Check-out: 10:30 hrs</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-4">
+                <span class="w-10 h-10 shrink-0 rounded-full bg-primary text-white flex items-center justify-center"><i
+                    class="fa-solid fa-ban"></i></span>
+                <div>
+                  <p class="font-semibold">Normas del hospedaje</p>
+                  <p class="text-dark/75">No se admiten mascotas</p>
                 </div>
               </li>
             </ul>
@@ -745,13 +769,8 @@
         ],
         photos: [
           {
-            src: 'Depto2.jpeg',
-            alt: 'Cocina equipada, comedor y calefacción del Apartamento Unidad 2 en Hospedaje Los Carrera, alojamiento en Osorno',
-            caption: 'Cocina equipada y comedor'
-          },
-          {
             src: 'Depto2.1.jpeg',
-            alt: 'Living-comedor con televisor pantalla plana del Apartamento Unidad 2 en Osorno',
+            alt: 'Living-comedor con televisor pantalla plana del Apartamento Unidad 2 en Hospedaje Los Carrera, alojamiento en Osorno',
             caption: 'Living-comedor con TV'
           },
           {
@@ -794,7 +813,7 @@
             caption: 'Habitación Matrimonial con TV y calefacción'
           },
           {
-            src: 'WhatsApp Image 2026-12-04 at 08.57.49(2).jpeg',
+            src: 'Matrimonial3.2.jpeg',
             alt: 'Vista interior de la Habitación Matrimonial Unidad 2 revestida en madera en Osorno',
             caption: 'Vista interior del dormitorio'
           },
